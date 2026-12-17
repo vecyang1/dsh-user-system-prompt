@@ -1,0 +1,4 @@
+# Global system prompt appended to every agent's harness system prompt.
+- insert:
+    - id: user-system-prompt
+      name: dsh-user-system-prompt

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "System prompt",
+    "description": "Adds a System prompt field to Settings → General. Its text is appended to every agent's system prompt, including subagents, from the next model step; a preset with a complete prompt still takes precedence. Stored in this profile by DSH Host settings; maximum 16,000 characters."
+  }
+}
