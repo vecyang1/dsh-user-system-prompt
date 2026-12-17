@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-17
+
+### Fixed
+
+- Raised the `@deepseek-ai/schemastery` dependency range from `~3.19.0` to `^3.20.1` to match DSH 0.3.0-rc.3 and `dsh-better-sidebar`'s `>=3.20.0 <4` peer requirement. The old pin forced the profile's hoisted schemastery down to 3.19.0 and produced an unsatisfied peer dependency warning.
+
 ## [1.0.0] - 2026-12-17
 
 ### Added
