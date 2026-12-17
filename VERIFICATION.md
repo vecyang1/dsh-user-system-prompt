@@ -13,6 +13,7 @@ Runtime: DeepSeek Harness `0.3.0-rc.3` (confirmed through the live `Runtime.getV
 | `node --check client.js` | passed |
 | `pnpm install --frozen-lockfile` | succeeded; no lockfile change |
 | npm tarball | See the release asset `dsh-user-system-prompt-1.0.0.tgz` |
+| isolated `web` install | `DSH_HOME=<temp> dsh plugin --profile web add github:vecyang1/dsh-user-system-prompt` succeeded and selected the bundle |
 
 ## Live profile checks
 
@@ -29,4 +30,4 @@ The following checks used the running DSH profile and the real, installed DSH pa
 
 - No pixel-level browser screenshot or real pointer/keyboard interaction check was completed: desktop accessibility access was unavailable and the app-access prompt timed out. The light and dark rendering, focus movement, click targets, and screen-reader output therefore still need an interactive browser check.
 - The standard `web` profile was not separately exercised; the live checks ran in a Desktop profile. Both use the same bundle and code.
-- The `dsh plugin --profile web add ...` CLI path was not separately executed; the same GitHub spec was installed through `plugin_manager`. The npm tarball contents were checked by packing the package.
+- The npm tarball contents were checked by packing the package. The npm registry install path remains untested until the package is published.

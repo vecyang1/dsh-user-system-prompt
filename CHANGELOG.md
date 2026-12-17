@@ -26,5 +26,6 @@ All notable changes to this project are documented here. The format follows [Kee
 - The installed `@deepseek-ai/dsh-system-prompt` renderer preserves literal `{{literal}}` text from the registered section.
 - The configured text was observed in the model-facing system prompt of a running DSH session.
 - A GitHub-spec install into the active Desktop profile completed with `application: applied` and no warnings.
+- A clean `web` profile under an isolated `DSH_HOME` installed successfully with the documented `dsh plugin --profile web add github:vecyang1/dsh-user-system-prompt` command.
 
 Visual and pointer-level verification in a browser is still pending (see `VERIFICATION.md`).
