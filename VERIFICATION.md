@@ -12,10 +12,10 @@ Runtime: DeepSeek Harness `0.3.0-rc.3` (confirmed through the live `Runtime.getV
 | `node --check index.js` | passed |
 | `node --check client.js` | passed |
 | `pnpm install --frozen-lockfile` | succeeded; no lockfile change |
-| npm tarball | See the release asset `dsh-user-system-prompt-1.0.0.tgz` |
+| npm tarball | 1.0.1: 13 files, 47,351 bytes unpacked, shasum `c187e1659490ebdd129accb46ddd5514af895e50`; registry tarball matches the local pack |
 | isolated `web` install | `DSH_HOME=<temp> dsh plugin --profile web add github:vecyang1/dsh-user-system-prompt` succeeded and selected the bundle |
-| npm release | `dsh-user-system-prompt@1.0.0` published on 2026-12-18; npm page showed `1.0.0 • Public`; `dist-tags.latest` = `1.0.0` |
-| clean npm install | `npm install dsh-user-system-prompt@1.0.0` in an empty directory installed the package; `import('dsh-user-system-prompt')` exposed `apply`, `inject`, `Config`, and `readPromptText` |
+| npm release | `dsh-user-system-prompt@1.0.0` published on 2026-12-18, then `1.0.1` (dependency fix + documentation); registry `dist-tags.latest` = `1.0.1` |
+| clean npm install | `npm install dsh-user-system-prompt@1.0.1` in an empty directory installed the package with `@deepseek-ai/schemastery@3.20.1`; `import('dsh-user-system-prompt')` exposed `apply`, `inject`, `Config`, and `readPromptText` |
 
 ## Live profile checks
 
