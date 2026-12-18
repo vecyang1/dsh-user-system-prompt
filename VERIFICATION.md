@@ -1,6 +1,6 @@
 # Verification
 
-Last checked: 2026-12-17.
+Last checked: 2026-12-18.
 
 Runtime: DeepSeek Harness `0.3.0-rc.3` (confirmed through the live `Runtime.getVersion` inspection and `dsh --version`), on macOS.
 
@@ -14,6 +14,8 @@ Runtime: DeepSeek Harness `0.3.0-rc.3` (confirmed through the live `Runtime.getV
 | `pnpm install --frozen-lockfile` | succeeded; no lockfile change |
 | npm tarball | See the release asset `dsh-user-system-prompt-1.0.0.tgz` |
 | isolated `web` install | `DSH_HOME=<temp> dsh plugin --profile web add github:vecyang1/dsh-user-system-prompt` succeeded and selected the bundle |
+| npm release | `dsh-user-system-prompt@1.0.0` published on 2026-12-18; npm page showed `1.0.0 • Public`; `dist-tags.latest` = `1.0.0` |
+| clean npm install | `npm install dsh-user-system-prompt@1.0.0` in an empty directory installed the package; `import('dsh-user-system-prompt')` exposed `apply`, `inject`, `Config`, and `readPromptText` |
 
 ## Live profile checks
 
@@ -30,4 +32,3 @@ The following checks used the running DSH profile and the real, installed DSH pa
 
 - No pixel-level browser screenshot or real pointer/keyboard interaction check was completed: desktop accessibility access was unavailable and the app-access prompt timed out. The light and dark rendering, focus movement, click targets, and screen-reader output therefore still need an interactive browser check.
 - The standard `web` profile was not separately exercised; the live checks ran in a Desktop profile. Both use the same bundle and code.
-- The npm tarball contents were checked by packing the package. The npm registry install path remains untested until the package is published.

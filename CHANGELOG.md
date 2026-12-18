@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-18
+
+### Changed
+
+- Documentation only: point the READMEs at the published npm package and show the npm install commands for Web and Desktop.
+- Record the npm publication and clean-install verification in `VERIFICATION.md`.
+
 ## [1.0.0] - 2026-12-17
 
 ### Added

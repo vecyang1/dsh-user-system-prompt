@@ -1,6 +1,6 @@
 {
   "name": "dsh-user-system-prompt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Adds a System prompt field to DeepSeek Harness settings and appends it to every agent's system prompt.",
   "license": "MIT",

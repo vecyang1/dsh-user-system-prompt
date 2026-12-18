@@ -1,6 +1,6 @@
 # DSH User System Prompt
 
-[简体中文](README.zh-CN.md)
+[![npm version](https://img.shields.io/npm/v/dsh-user-system-prompt)](https://www.npmjs.com/package/dsh-user-system-prompt) · [简体中文](README.zh-CN.md)
 
 A global **System prompt** field for [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness). It appends your own instructions to every agent's system prompt and stores them in the profile through the normal DSH Host settings service.
 
@@ -39,10 +39,18 @@ You can also clone this repository and use **Plugins → Add plugin** in the Des
 
 ### From npm
 
-Once the package is published to npm, install it by package name:
+Install [dsh-user-system-prompt](https://www.npmjs.com/package/dsh-user-system-prompt) by package name.
+
+For a Web profile:
 
 ```bash
 dsh plugin --profile web add dsh-user-system-prompt
+```
+
+For DSH Desktop, fully quit the app first, then run:
+
+```bash
+dsh plugin --profile desktop add dsh-user-system-prompt
 ```
 
 ### From a local checkout

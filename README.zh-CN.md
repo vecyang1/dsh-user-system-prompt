@@ -1,6 +1,6 @@
 # DSH 用户系统提示词
 
-[English](README.md)
+[![npm version](https://img.shields.io/npm/v/dsh-user-system-prompt)](https://www.npmjs.com/package/dsh-user-system-prompt) · [English](README.md)
 
 为 [DeepSeek Harness](https://github.com/deepseek-ai/DeepSeek-Harness) 增加一个全局**系统提示词**输入框。它会把你的指令追加到所有 Agent 的系统提示词之后，并通过 DSH Host 自带的设置服务保存在当前 profile 中。
 
@@ -39,10 +39,18 @@ dsh plugin --profile desktop add github:vecyang1/dsh-user-system-prompt
 
 ### 从 npm 安装
 
-npm 包发布后，可按包名安装：
+安装 [dsh-user-system-prompt](https://www.npmjs.com/package/dsh-user-system-prompt)：
+
+Web profile：
 
 ```bash
 dsh plugin --profile web add dsh-user-system-prompt
+```
+
+DSH Desktop 请先完整退出应用，然后执行：
+
+```bash
+dsh plugin --profile desktop add dsh-user-system-prompt
 ```
 
 ### 从本地 checkout 安装
