@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [1.0.1] - 2026-12-18
 
+### Fixed
+
+- Raised the `@deepseek-ai/schemastery` dependency range from `~3.19.0` to `^3.20.1` to match DSH 0.3.0-rc.3 and `dsh-better-sidebar`'s `>=3.20.0 <4` peer requirement. The old pin forced the profile's hoisted schemastery down to 3.19.0 and produced an unsatisfied peer dependency warning.
+
 ### Changed
 
 - Documentation only: point the READMEs at the published npm package and show the npm install commands for Web and Desktop.
